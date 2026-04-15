@@ -1,2 +1,10 @@
-# Temperature-Convertor
-Its a temperature convertor website where a person can convert temperature from Celsius to Faren height and vice-vrsa
+# Temperature Converter 🌡️
+
+## Features
+- Convert C → F
+- Convert F → C
+
+## Tech Used
+- HTML
+- CSS
+- JavaScript
